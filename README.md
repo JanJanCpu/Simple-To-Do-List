@@ -31,6 +31,7 @@ A **desktop To-Do List application** built with Kotlin & JavaFX. Manage tasks ef
 - IntelliJ IDEA (Community or Ultimate)
 
 ---
+### Run the EXE file with Java version 23 installed. Since this is a student-developed application, the executable is not digitally signed. Windows may display a SmartScreen warning for unknown apps. This is expected behavior for unsigned educational software. A windows defender may appear but click on more info and run anyway. The app then should open.
 
 ## Setup & Run
 
